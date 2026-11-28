@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite our paper below."
+title: "mmp-wormhole-echoes: v2.0, revised paper"
+type: software
+authors:
+  - family-names: Mondal
+    given-names: Rajdeep
+    affiliation: "Indian Institute of Science Education and Research Tirupati and Presidency University, Kolkata"
+  - family-names: Sadhukhan
+    given-names: Abhishake
+    affiliation: "Presidency University, Kolkata"
+version: "2.0"
+date-released: 2026-11-27
+doi: 10.5281/zenodo.24578801
+repository-code: "https://github.com/abhishakesadhukhan/mmp-wormhole-echoes"
+license: MIT
+abstract: "A Jupyter notebook that reproduces the numbers, tables and figures of version 3 of our arXiv paper on echoes from the Maldacena-Milekhin-Popov wormhole."
+keywords:
+  - traversable wormhole
+  - Maldacena-Milekhin-Popov wormhole
+  - echoes
+  - extremal Reissner-Nordstrom
+  - greybody factors
+preferred-citation:
+  type: article
+  title: "Echoes of the Maldacena-Milekhin-Popov traversable wormhole"
+  authors:
+    - family-names: Mondal
+      given-names: Rajdeep
+    - family-names: Sadhukhan
+      given-names: Abhishake
+  year: 2026
+  doi: 10.48550/arXiv.2511.22671
+  url: "https://arxiv.org/abs/2511.22671v3"
+  identifiers:
+    - type: other
+      value: "arXiv:2511.22671v3"
